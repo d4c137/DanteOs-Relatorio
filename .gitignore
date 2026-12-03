@@ -1,0 +1,7 @@
+@"
+bin/
+obj/
+PublicacaoLinux/
+*.exe
+*.pdb
+"@ | Out-File -FilePath .gitignore -Encoding utf8

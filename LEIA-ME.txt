@@ -1,0 +1,14 @@
+====================================================
+  DanteOs - Gerador de Laudo Tecnico (UGTSIC/SESAP)
+====================================================
+
+COMO USAR:
+1. Extraia todos os arquivos desta pasta para o seu pendrive ou computador.
+   (Nao apague nem renomeie os arquivos internos).
+2. Execute "Gerar_Relatorio.bat" (ou "DanteOs_Relatorio.exe").
+3. Digite o numero do TOMBO / Patrimonio e as Observacoes (ou aperte ENTER).
+4. Escolha se deseja imprimir na parte de baixo da OS (Meia Folha).
+
+ONDE OS RELATORIOS FICAM SALVOS:
+- Pasta "PDF"    -> Quando executado no Windows normal.
+- Pasta "PDF_PE" -> Quando executado via pendrive de boot (AB Multiboot / WinPE).
