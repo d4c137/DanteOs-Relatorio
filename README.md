@@ -1,4 +1,3 @@
-@"
 # DanteOs — Ferramenta Portátil de Diagnóstico e Laudo Técnico
 
 Utilitário portátil desenvolvido para assistência técnica, manutenção preventiva e auditoria de patrimônio, capaz de coletar especificações completas de hardware e sistema operacional e gerar laudos técnicos em PDF prontos para impressão.
